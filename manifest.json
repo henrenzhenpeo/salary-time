@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "工资计时器",
+  "version": "1.0.0",
+  "description": "精确到毫秒的实时工资计算器，支持多币种，自动计算从上次发薪日开始的累计收入",
+  "permissions": [],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+

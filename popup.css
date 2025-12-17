@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  width: 420px;
+  min-height: 600px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+}
+
+.container {
+  padding: 20px;
+  background: white;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+/* 主要显示区域 */
+.main-display {
+  margin-bottom: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+}
+
+.time-section {
+  margin-bottom: 15px;
+}
+
+.time-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.time-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: #667eea;
+  font-family: 'Courier New', monospace;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(102, 126, 234, 0.2);
+}
+
+.earnings-section {
+  padding: 18px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.earnings-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.earnings-value {
+  font-size: 42px;
+  font-weight: bold;
+  color: #28a745;
+  font-family: 'Courier New', monospace;
+  margin: 8px 0;
+  text-shadow: 0 2px 4px rgba(40, 167, 69, 0.2);
+}
+
+.currency-display {
+  font-size: 16px;
+  color: #666;
+  font-weight: 600;
+}
+
+/* 时薪和秒薪显示 */
+.rate-display {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.rate-section {
+  flex: 1;
+  padding: 12px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #dee2e6;
+}
+
+.rate-label {
+  font-size: 11px;
+  color: #666;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rate-value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 3px;
+}
+
+.rate-unit {
+  font-size: 11px;
+  color: #666;
+}
+
+/* 表单区域 */
+.form-section {
+  margin-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-group-half {
+  flex: 1;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #555;
+  font-size: 14px;
+}
+
+input[type="number"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #c82333;
+  transform: translateY(-2px);
+}
+
+/* 按钮区域 */
+.button-section {
+  margin-bottom: 15px;
+  margin-top: 0;
+}
+
+.button-section .btn {
+  margin-bottom: 8px;
+}
+
+.info-section {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fff3cd;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-label {
+  font-size: 14px;
+  color: #856404;
+}
+
+.info-value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #856404;
+}
+
